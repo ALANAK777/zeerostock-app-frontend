@@ -56,13 +56,12 @@ const FilterPanel = ({ onFilterChange, filters }) => {
 
   const categories = [
     'Electronics',
-    'Clothing',
-    'Books',
-    'Home & Garden',
-    'Sports',
-    'Toys',
-    'Food & Beverages',
-    'Health & Beauty'
+    'Accessories',
+    'Audio',
+    'Components',
+    'Microcontrollers',
+    'Lighting',
+    'Cables'
   ];
 
   return (
